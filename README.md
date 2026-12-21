@@ -32,10 +32,19 @@ The program automatically calculates the amount for each item and displays the f
 
   Project Structure
 
-Shopping-Bill-Generator/
+Shopping-List-Generator/
 │
-├── sopping_bill.py
-└── README.md
+├── README.md
+│
+├── shopping_list.py
+│
+├── Shopping_List_Generator_Project_Report.pdf
+│
+└── screenshots/
+    │
+    ├── output_1.png
+    ├── output_2.png
+    └── output_3.png
 
  Requirements
 
